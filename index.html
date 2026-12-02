@@ -25,6 +25,9 @@ h1{margin:0 0 10px;font-size:clamp(22px,5vw,32px);line-height:1.25}
 .legend span{display:flex;align-items:center;gap:5px;white-space:nowrap}
 .legend img{width:50px;height:50px;object-fit:contain;flex:0 0 auto}
 .note{font-size:12px;opacity:.7;margin-top:10px}
+#gameOverClose {
+  color: #000;
+}
 @media (hover:none),(pointer:coarse){.cell{cursor:pointer}.stomp-shoe{width:92%;height:92%;left:4%}}
 @media(max-width:600px){
   body{min-height:100svh}
@@ -79,7 +82,7 @@ h1{margin:0 0 10px;font-size:clamp(22px,5vw,32px);line-height:1.25}
 <img src="images/mole_black.svg" alt="ちょんまげ">
 <p>なんだコレは…看過できない……<br>共◯党さん、どう思いますか？</p>
 <p>スコア: <span id="popup-score">0</span></p>
-<form method="dialog"><button id="close-popup" type="submit">閉じる</button></form>
+<form method="dialog"><button id="close-popup" type="submit" class="gameOverClose">閉じる</button></form>
 </dialog>
 <script src="game.js"></script>
 </body>
